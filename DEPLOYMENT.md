@@ -1,6 +1,6 @@
 # GitHub Pages deployment
 
-The workflow in `.github/workflows/deploy.yml` checks that `index.html` is non-empty and contains the expected HTML document, title, and home page before building and publishing it to GitHub Pages. These checks run on pushes and pull requests to `main` or `master`; pull requests build the site artifact without deploying it. You can also start a deployment from the Actions tab with **Run workflow**.
+The workflow in `.github/workflows/deploy.yml` runs the application tests in `tests/site.test.js` on pushes and pull requests to `main` or `master`. The tests cover listing display and filtering, login/logout, and signup. The site is built and deployed only after the tests pass; pull requests run the tests and build the artifact but do not deploy. You can also start the workflow from the Actions tab with **Run workflow**.
 
 ## One-time setup
 
